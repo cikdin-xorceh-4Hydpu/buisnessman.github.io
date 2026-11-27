@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vélocité — véhicules d'exception soigneusement sélectionnés.">
+  <title>Vélocité — L'exception automobile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <a class="brand" href="#" aria-label="Vélocité, accueil">
+      <span class="brand-mark"></span>
+      <span>VÉLOCITÉ</span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#collection">Collection</a>
+      <a href="#services">Services</a>
+      <a href="#story">Notre histoire</a>
+    </nav>
+    <button class="menu-btn" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg" role="img" aria-label="Voiture de sport moderne sur une route"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">VOITURES D'EXCEPTION <span></span> 2026</p>
+        <h1>La route,<br><em>autrement.</em></h1>
+        <p class="hero-description">Une sélection exigeante de voitures rares.<br>Choisissez celle qui vous ressemble.</p>
+        <a class="cta" href="#collection">Découvrir la collection <b>↗</b></a>
+      </div>
+      <aside class="hero-stat">
+        <strong>240<span>+</span></strong>
+        <p>véhicules disponibles</p>
+      </aside>
+      <p class="scroll">DÉFILER <span>↓</span></p>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="section-head">
+        <div>
+          <p class="kicker">LA COLLECTION</p>
+          <h2>Nos voitures <em>en vedette</em></h2>
+        </div>
+        <div class="filters" aria-label="Filtrer les voitures">
+          <button class="active" data-filter="all">Tous</button>
+          <button data-filter="sport">Sport</button>
+          <button data-filter="luxury">Luxe</button>
+          <button data-filter="suv">SUV</button>
+        </div>
+      </div>
+
+      <div class="car-grid">
+        <article class="car-card" data-category="sport">
+          <div class="car-image">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85" alt="Porsche 911 noire">
+            <span class="tag">Nouveau</span>
+            <button class="favorite" aria-label="Ajouter aux favoris">♡</button>
+          </div>
+          <div class="car-info">
+            <p>Porsche</p>
+            <h3>911 Carrera GTS</h3>
+            <div class="specs"><span>2025</span><span>2 800 km</span><span>Essence</span></div>
+            <div class="price-row"><strong>184 900 €</strong><a href="#contact" aria-label="Voir Porsche 911 Carrera GTS">↗</a></div>
+          </div>
+        </article>
+
+        <article class="car-card" data-category="luxury">
+          <div class="car-image">
+            <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1400&q=85" alt="Mercedes Classe S grise">
+            <span class="tag">Certifié</span>
+            <button class="favorite" aria-label="Ajouter aux favoris">♡</button>
+          </div>
+          <div class="car-info">
+            <p>Mercedes-Benz</p>
+            <h3>Classe S 580</h3>
+            <div class="specs"><span>2024</span><span>11 200 km</span><span>Hybride</span></div>
+            <div class="price-row"><strong>142 500 €</strong><a href="#contact" aria-label="Voir Mercedes Classe S 580">↗</a></div>
+          </div>
+        </article>
+
+        <article class="car-card" data-category="suv">
+          <div class="car-image">
+            <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=85" alt="SUV de luxe sur route">
+            <span class="tag">Exclusivité</span>
+            <button class="favorite" aria-label="Ajouter aux favoris">♡</button>
+          </div>
+          <div class="car-info">
+            <p>Range Rover</p>
+            <h3>Sport P400</h3>
+            <div class="specs"><span>2025</span><span>6 400 km</span><span>Hybride</span></div>
+            <div class="price-row"><strong>126 800 €</strong><a href="#contact" aria-label="Voir Range Rover Sport P400">↗</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <p class="kicker">NOTRE SAVOIR-FAIRE</p>
+      <div class="service-grid">
+        <article><span>01</span><h3>Recherche sur mesure</h3><p>Nous trouvons le véhicule rare qui correspond exactement à vos attentes.</p></article>
+        <article><span>02</span><h3>Expertise complète</h3><p>Chaque modèle est inspecté, vérifié et présenté avec transparence.</p></article>
+        <article><span>03</span><h3>Livraison privée</h3><p>Votre voiture vous est livrée partout en Europe, dans les meilleures conditions.</p></article>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-image"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=85" alt="Voiture classique dans un atelier"></div>
+      <div class="story-copy">
+        <p class="kicker">DEPUIS 2012</p>
+        <h2>Plus qu'une voiture,<br><em>une passion.</em></h2>
+        <p>Notre équipe rassemble des passionnés, des experts et des collectionneurs autour d'une seule exigence : faire vivre une expérience automobile remarquable.</p>
+        <a class="text-link" href="#contact">Faire connaissance <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <p>Prêt à prendre la route ?</p>
+      <h2>Votre prochaine voiture<br>vous attend.</h2>
+      <a class="cta light" href="mailto:contact@velocite.fr">Nous contacter <b>↗</b></a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand dark" href="#"><span class="brand-mark"></span><span>VÉLOCITÉ</span></a>
+    <p>© 2026 Vélocité. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
