@@ -1,0 +1,29 @@
+/* Maison Élite — refinement and price presentation */
+:root { scroll-padding-top: 96px; }
+.header { position: sticky; top: 0; }
+.product-card { display: flex; flex-direction: column; }
+.product-copy { min-height: 55px; }
+.product-price { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 20px 0 0; padding: 14px 0 12px; border-top: 1px solid rgba(23,23,20,.14); }
+.product-price span { color: #77736b; font-size: 10px; letter-spacing: .06em; }
+.product-price strong { color: #8b6e3d; font-family: 'Manrope', sans-serif; font-size: 17px; font-weight: 700; white-space: nowrap; }
+.product-link { margin-top: auto; }
+.price-disclaimer { max-width: 760px; margin: 30px 0 0 auto; color: #77736b; font-size: 11px; line-height: 1.8; text-align: right; }
+.product-card { transition: transform .3s ease; }
+.product-card:hover { transform: translateY(-4px); }
+.filters button { border-radius: 2px; }
+.button, .header-cta, .product-link, .text-link { transition: color .2s ease, background .2s ease, transform .2s ease; }
+.contact { background-image: radial-gradient(ellipse at 50% 110%, rgba(184,154,98,.16), transparent 58%); }
+footer { border-top: 1px solid rgba(23,23,20,.12); }
+@media (max-width: 900px) {
+  .header { position: sticky; }
+  .product-copy { min-height: 0; }
+  .price-disclaimer { margin-left: 0; text-align: left; }
+}
+@media (max-width: 650px) {
+  .product-price { align-items: flex-start; flex-direction: column; gap: 5px; }
+  .product-price strong { font-size: 16px; }
+  .price-disclaimer { font-size: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .product-card, .button, .header-cta, .product-link, .text-link { transition: none; }
+}
