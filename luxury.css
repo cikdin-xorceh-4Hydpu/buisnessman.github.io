@@ -1,0 +1,75 @@
+/* Maison Élite — premium showroom direction */
+:root {
+  --ink: #171714;
+  --paper: #f3f0e9;
+  --red: #b89a62;
+  --muted: #77736b;
+  --line: rgba(23, 23, 20, .16);
+}
+
+body { background: var(--paper); color: var(--ink); }
+.announcement { background: #171714; color: #d3bd8d; letter-spacing: .22em; }
+.header { background: rgba(243, 240, 233, .97); }
+.brand { font-family: 'Manrope', sans-serif; font-size: 15px; letter-spacing: .08em; }
+.brand-mark { background: var(--red); color: #171714; font-family: 'Playfair Display', serif; font-style: normal; }
+.brand-red, .nav a:hover, .back-top:hover { color: #9c7d45; }
+.nav a { letter-spacing: .04em; }
+.header-cta { border-color: var(--red); letter-spacing: .04em; }
+.header-cta span, .kicker { color: #9c7d45; }
+.hero { background: #141412; }
+.hero-bg {
+  background-image: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2200&q=90');
+  background-position: center 57%;
+  filter: saturate(.72) contrast(1.05);
+}
+.hero-shade { background: linear-gradient(90deg, rgba(10,10,9,.82), rgba(10,10,9,.48) 48%, rgba(10,10,9,.08)), linear-gradient(0deg, rgba(10,10,9,.48), transparent 42%); }
+h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; }
+h1 { font-size: clamp(72px, 10vw, 132px); line-height: .88; letter-spacing: -.055em; }
+h1 em, h2 em { color: #d2b77f; font-weight: 500; }
+.eyebrow { letter-spacing: .22em; }
+.eyebrow i { background: var(--red); }
+.live-dot { background: #d2b77f; }
+.button-red { background: #c3a66e; color: #171714; }
+.button-red:hover { background: #dfc58e; }
+.hero-note strong { color: #d2b77f; }
+.ticker { background: #b89a62; color: #171714; }
+.ticker-track { letter-spacing: .13em; }
+.section-head h2, .manifesto-copy h2, .perks h2 { font-size: clamp(42px, 5vw, 67px); line-height: 1.05; }
+.filters button { border-color: rgba(23,23,20,.22); color: #625e55; }
+.filters button.active, .filters button:hover { background: #171714; border-color: #171714; color: #e4d3ad; }
+.product-visual { background: #dfdbd2; }
+.product-visual img { filter: saturate(.8); transition: transform .6s, filter .4s; }
+.product-card:hover .product-visual img { filter: saturate(1); }
+.product-label { background: rgba(23,23,20,.88); color: #e2cc9c; letter-spacing: .13em; }
+.product-arrow { background: #c3a66e; color: #171714; }
+.product-details h3 { font-size: 27px; }
+.product-details > div > p, .product-number { letter-spacing: .14em; }
+.product-link { border-color: rgba(23,23,20,.2); }
+.product-link span, .text-link span { color: #9c7d45; }
+.manifesto { background: #171714; }
+.manifesto-photo { background-image: url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1400&q=85'); filter: saturate(.55); }
+.manifesto-copy h2 { font-size: clamp(46px, 5.5vw, 76px); }
+.manifesto-copy h2 em { color: #d2b77f; }
+.manifesto-index { color: #d2b77f; }
+.perk-grid article { border-color: var(--line); }
+.perk-icon { color: #9c7d45; }
+.perk-grid h3 { font-size: 23px; }
+.contact { background: #171714; }
+.contact .kicker { color: #d2b77f; }
+.contact h2 { font-size: clamp(48px, 7vw, 88px); line-height: 1; }
+.contact-stamp { color: rgba(210,183,127,.23); }
+.button-light { background: #e7dcc3; color: #171714; }
+.button-light:hover { background: #fff; }
+footer .brand-mark { color: #171714; }
+.menu-btn span { background: var(--ink); }
+
+@media (max-width: 650px) {
+  .hero { min-height: 560px; }
+  .hero-content { top: 16%; }
+  h1 { font-size: clamp(66px, 17vw, 100px); }
+  .section-head h2, .manifesto-copy h2, .perks h2 { font-size: 43px; }
+  .filters { flex-wrap: wrap; }
+  .filters button { padding: 9px 12px; }
+  .manifesto-photo { min-height: 300px; }
+  .contact h2 { font-size: 53px; }
+}
