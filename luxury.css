@@ -63,6 +63,33 @@ h1 em, h2 em { color: #d2b77f; font-weight: 500; }
 footer .brand-mark { color: #171714; }
 .menu-btn span { background: var(--ink); }
 
+/* Drift kart experience */
+.drift-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 600px;
+  background: #e8e3d8;
+}
+.drift-image {
+  min-height: 500px;
+  background: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1400&q=85') center/cover no-repeat;
+}
+.drift-copy {
+  align-self: center;
+  max-width: 650px;
+  padding: 75px clamp(35px, 7vw, 110px);
+}
+.drift-copy h2 { margin: 0 0 22px; font-size: clamp(48px, 6vw, 78px); line-height: .98; }
+.drift-copy > p:not(.kicker):not(.drift-note) { color: #625e55; font-size: 15px; line-height: 1.8; }
+.drift-highlights { list-style: none; padding: 12px 0 24px; margin: 0; }
+.drift-highlights li { display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
+.drift-highlights li span { color: #9c7d45; font-weight: 700; }
+.drift-note { color: #77736b; font-size: 11px; line-height: 1.6; margin-top: 20px; }
+
+@media (max-width: 900px) {
+  .drift-section { grid-template-columns: 1fr 1fr; }
+  .drift-copy { padding: 55px 35px; }
+}
 @media (max-width: 650px) {
   .hero { min-height: 560px; }
   .hero-content { top: 16%; }
@@ -72,4 +99,7 @@ footer .brand-mark { color: #171714; }
   .filters button { padding: 9px 12px; }
   .manifesto-photo { min-height: 300px; }
   .contact h2 { font-size: 53px; }
+  .drift-section { grid-template-columns: 1fr; }
+  .drift-image { min-height: 300px; }
+  .drift-copy { padding: 55px 7%; }
 }
