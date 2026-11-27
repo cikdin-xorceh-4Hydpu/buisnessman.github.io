@@ -1,0 +1,10 @@
+@media (max-width: 900px) {
+  .nav { display: none; }
+  .menu-btn { display: flex; flex-direction: column; gap: 6px; border: 0; background: transparent; }
+  .menu-btn span { width: 24px; height: 1px; background: white; }
+  .nav.open { display: flex; position: absolute; top: 92px; left: 0; right: 0; background: var(--ink); flex-direction: column; padding: 30px 5.5%; }
+  .hero-content { left: 7%; }
+  .hero-stat { display: none; }
+  .car-grid { grid-template-columns: 1fr 1fr; }
+  .story { grid-template-columns: 1fr; }
+}

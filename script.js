@@ -39,6 +39,7 @@ document.querySelectorAll('.favorite').forEach(button => {
     const active = button.classList.toggle('active');
     button.textContent = active ? '♥' : '♡';
     button.setAttribute('aria-pressed', String(active));
-    button.setAttribute('aria-label', `${active ? 'Retirer' : 'Ajouter'} ${button.dataset.carName || 'cette voiture'} ${active ? 'des' : 'aux'} favoris`);
+    const carName = button.closest('.car-card')?.querySelector('h3')?.textContent || 'cette voiture';
+    button.setAttribute('aria-label', `${active ? 'Retirer' : 'Ajouter'} ${carName} ${active ? 'des' : 'aux'} favoris`);
   });
 });
