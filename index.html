@@ -4,6 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Vélocité — véhicules d'exception soigneusement sélectionnés.">
+  <meta name="theme-color" content="#10110f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vélocité — L'exception automobile">
+  <meta property="og:description" content="Découvrez une sélection exigeante de voitures rares et d'exception.">
   <title>Vélocité — L'exception automobile</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,7 +25,7 @@
       <a href="#services">Services</a>
       <a href="#story">Notre histoire</a>
     </nav>
-    <button class="menu-btn" aria-label="Ouvrir le menu" aria-expanded="false">
+    <button class="menu-btn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-nav">
       <span></span><span></span>
     </button>
   </header>
@@ -50,10 +54,10 @@
           <h2>Nos voitures <em>en vedette</em></h2>
         </div>
         <div class="filters" aria-label="Filtrer les voitures">
-          <button class="active" data-filter="all">Tous</button>
-          <button data-filter="sport">Sport</button>
-          <button data-filter="luxury">Luxe</button>
-          <button data-filter="suv">SUV</button>
+          <button class="active" data-filter="all" aria-pressed="true">Tous</button>
+          <button data-filter="sport" aria-pressed="false">Sport</button>
+          <button data-filter="luxury" aria-pressed="false">Luxe</button>
+          <button data-filter="suv" aria-pressed="false">SUV</button>
         </div>
       </div>
 
@@ -62,7 +66,7 @@
           <div class="car-image">
             <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85" alt="Porsche 911 noire">
             <span class="tag">Nouveau</span>
-            <button class="favorite" aria-label="Ajouter aux favoris">♡</button>
+            <button class="favorite" aria-label="Ajouter Porsche 911 Carrera GTS aux favoris" aria-pressed="false">♡</button>
           </div>
           <div class="car-info">
             <p>Porsche</p>
@@ -76,7 +80,7 @@
           <div class="car-image">
             <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1400&q=85" alt="Mercedes Classe S grise">
             <span class="tag">Certifié</span>
-            <button class="favorite" aria-label="Ajouter aux favoris">♡</button>
+            <button class="favorite" aria-label="Ajouter Mercedes Classe S 580 aux favoris" aria-pressed="false">♡</button>
           </div>
           <div class="car-info">
             <p>Mercedes-Benz</p>
@@ -90,7 +94,7 @@
           <div class="car-image">
             <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1400&q=85" alt="SUV de luxe sur route">
             <span class="tag">Exclusivité</span>
-            <button class="favorite" aria-label="Ajouter aux favoris">♡</button>
+            <button class="favorite" aria-label="Ajouter Range Rover Sport P400 aux favoris" aria-pressed="false">♡</button>
           </div>
           <div class="car-info">
             <p>Range Rover</p>
